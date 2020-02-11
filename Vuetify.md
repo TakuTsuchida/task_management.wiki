@@ -12,13 +12,13 @@ npm install --save vuetify
 npm install --save material-design-icons-iconfont
 ```
 
-## `main.js`へ以下をimportする。
+## `main.js`へ以下をインポート
 ```bash
 import 'vuetify/dist/vuetify.min.css'
 import 'material-design-icons-iconfont/dist/material-design-icons.css'
 ```
 
-## `yarn`で反映する。
+## `yarn`で反映
 ```
 yarn
 yarn serve
