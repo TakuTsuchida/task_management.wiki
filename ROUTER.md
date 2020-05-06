@@ -1,0 +1,14 @@
+App
+- Auth
+  - Login
+  - Signup
+- Home
+  - Index
+  - Account
+    - Index
+    - Update
+  - Health
+    - Index
+    - Weight
+      - Index
+      - Create
